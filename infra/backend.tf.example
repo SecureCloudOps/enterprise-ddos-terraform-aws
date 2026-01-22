@@ -1,0 +1,9 @@
+terraform {
+  backend "s3" {
+    bucket         = "REPLACE_ME_STATE_BUCKET_NAME"
+    key            = "enterprise-ddos-terraform-aws/dev/terraform.tfstate"
+    region         = "us-east-1"
+    dynamodb_table = "REPLACE_ME_LOCK_TABLE_NAME"
+    encrypt        = true
+  }
+}

@@ -1,0 +1,24 @@
+region       = "us-east-1"
+environment  = "dev"
+project_name = "enterprise-ddos-terraform-aws"
+
+# Networking
+vpc_cidr             = "10.10.0.0/16"
+azs                  = ["us-east-1a", "us-east-1b"]
+public_subnet_cidrs  = ["10.10.1.0/24", "10.10.2.0/24"]
+private_subnet_cidrs = ["10.10.11.0/24", "10.10.12.0/24"]
+
+# WAF recommended defaults
+waf_allowed_countries = ["US", "CA"]
+waf_rate_limit        = 2000
+ip_allowlist          = []
+ip_denylist           = []
+
+# Logging
+log_retention_days = 30
+
+github_owner     = "REPLACE_ME"
+github_repo      = "REPLACE_ME"
+github_oidc_provider_arn = "arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com"
+state_bucket_name = "REPLACE_ME_STATE_BUCKET_NAME"
+lock_table_name   = "REPLACE_ME_LOCK_TABLE_NAME"

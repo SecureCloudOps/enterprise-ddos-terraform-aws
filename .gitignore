@@ -1,0 +1,65 @@
+# Keys and certs
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.backup
+infra/**/.terraform.tfstate.lock.info
+.terraform.lock.hcl
+
+# Terraform plans and overrides
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files (never commit)
+*.tfvars
+*.tfvars.json
+
+# Terraform logs
+crash.log
+crash.*.log
+terraform.log
+
+# Backend files
+backend.tf
+infra/backend.tf
+
+# Environment
+.env.*
+.venv/
+docs/.venv/
+**/__pycache__/
+*.pyc
+
+# AWS
+.aws/
+
+# Keys & Certs
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS / Editor
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Build / Docs artifacts
+site/
+dist/
+build/
